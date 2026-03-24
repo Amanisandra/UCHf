@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UCH Foundation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .page { display: none; }
+    .page.active { display: block; }
+    .nav-link.active {
+      color: #166534;
+      font-weight: 700;
+      border-bottom: 2px solid #166534;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+      <h1 class="text-2xl font-bold text-green-700">UCH Foundation</h1>
+      <nav class="flex flex-wrap justify-center gap-4 text-sm md:text-base">
+        <a href="#home" class="nav-link hover:text-green-700">Home</a>
+        <a href="#about" class="nav-link hover:text-green-700">About</a>
+        <a href="#impact" class="nav-link hover:text-green-700">Impact</a>
+        <a href="#gallery" class="nav-link hover:text-green-700">Gallery</a>
+        <a href="#donate" class="nav-link hover:text-green-700">Donate</a>
+        <a href="#contact" class="nav-link hover:text-green-700">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HOME PAGE -->
+  <main id="home" class="page active">
+    <section class="bg-gradient-to-r from-green-200 to-green-100 py-20 px-4 text-center">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">Giving Hope. Changing Lives.</h2>
+        <p class="text-lg md:text-xl mb-8">Supporting orphans and women affected by war, poverty, and violence in Congo.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="#donate" class="bg-green-700 text-white px-6 py-3 rounded-2xl font-semibold hover:bg-green-800">Support Our Mission</a>
+          <a href="#gallery" class="bg-white text-green-700 border border-green-700 px-6 py-3 rounded-2xl font-semibold hover:bg-green-50">See Our Work</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto py-14 px-4">
+      <div class="grid md:grid-cols-3 gap-6 text-center">
+        <div class="bg-white rounded-2xl shadow p-8">
+          <h4 class="text-4xl font-bold text-green-700">200+</h4>
+          <p class="mt-2">People Helped</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-8">
+          <h4 class="text-4xl font-bold text-green-700">100+</h4>
+          <p class="mt-2">Children Supported</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-8">
+          <h4 class="text-4xl font-bold text-green-700">50+</h4>
+          <p class="mt-2">Women Empowered</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 pb-16">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h3 class="text-3xl font-bold mb-4">Why We Help</h3>
+          <p class="mb-4">Children are the future. Every child deserves safety, education, dignity, and hope. In many parts of Congo, children grow up without basic needs, while many women face violence, poverty, and trauma with little support.</p>
+          <p class="mb-4">UCH Foundation exists to stand with these families, provide practical help, and create new opportunities for a better future.</p>
+          <a href="#about" class="inline-block mt-2 text-green-700 font-semibold">Read Our Story →</a>
+        </div>
+        <img src="/mnt/data/94BA962C-6D77-4626-9248-DD3C0CE274B0.jpg" alt="Community outreach with children" class="w-full h-[360px] object-cover rounded-2xl shadow">
+      </div>
+    </section>
+  </main>
+
+  <!-- ABOUT PAGE -->
+  <main id="about" class="page">
+    <section class="max-w-5xl mx-auto py-16 px-4">
+      <h2 class="text-4xl font-bold mb-8 text-green-700">Our Story</h2>
+      <div class="bg-white rounded-2xl shadow p-8 md:p-10">
+        <p class="mb-4"><strong>My name is Sandra Amani</strong>, and this foundation was born from what I have seen and lived.</p>
+        <p class="mb-4">Growing up connected to Congo, I witnessed children with no parents, no support, and no opportunity to go to school. I saw women who had experienced violence and were left to rebuild their lives alone, without help, resources, or hope.</p>
+        <p class="mb-4">These are not just stories to me. They are real people, real families, and real pain. I remember children walking long distances just to survive, and women doing everything they could to keep their families going.</p>
+        <p class="mb-4">I knew I could not ignore it. I knew I had to do something.</p>
+        <p class="mb-4">What started as a small effort to help a few people has grown into <strong>United Communities Hope Foundation (UCH)</strong> — a mission to give hope, restore dignity, and create real opportunities.</p>
+        <p class="mb-4">Today, we help children access school support, assist vulnerable women, distribute clothing and basic supplies, and stand beside communities that need it most.</p>
+        <p class="font-semibold text-green-700">Our story is still being written, and you can be part of it.</p>
+        
+        <div class="mt-8 border-t pt-6">
+          <h3 class="text-2xl font-bold mb-4 text-green-700">Leadership Team</h3>
+          <ul class="space-y-2">
+            <li><strong>Sandra Amani</strong> – Founder</li>
+            <li><strong>Marie-Claire Ruvunagiza</strong> – Co-Founder</li>
+            <li><strong>Justin Ruvunangiza</strong> – Head of Finance</li>
+            <li><strong>Mwinja Josephine Mubalama</strong> – Representative in Congo</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto pb-16 px-4">
+      <div class="grid md:grid-cols-2 gap-6">
+        <img src="/mnt/data/bdffc3dd-669d-43c7-be4e-118789efff18.jpg" alt="UCH team standing together" class="w-full h-[380px] object-cover rounded-2xl shadow">
+        <img src="/mnt/data/1607d5dc-9241-4fe7-adc5-49b8f1d129d6.jpg" alt="Volunteer support and donation activity" class="w-full h-[380px] object-cover rounded-2xl shadow">
+      </div>
+    </section>
+  </main>
+
+  <!-- IMPACT PAGE -->
+  <main id="impact" class="page">
+    <section class="max-w-6xl mx-auto py-16 px-4">
+      <h2 class="text-4xl font-bold mb-8 text-green-700">Our Impact</h2>
+      <div class="grid md:grid-cols-3 gap-6 mb-10">
+        <div class="bg-white rounded-2xl shadow p-6">
+          <h3 class="text-2xl font-semibold mb-3">Support for Women</h3>
+          <p>We help women facing hardship with clothing, essential items, encouragement, and community care.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6">
+          <h3 class="text-2xl font-semibold mb-3">Care for Children</h3>
+          <p>We stand with vulnerable children by bringing practical support, hope, and attention to their needs.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6">
+          <h3 class="text-2xl font-semibold mb-3">Community Outreach</h3>
+          <p>We visit communities directly, listen to their needs, and bring help where it is needed most.</p>
+        </div>
+      </div>
+
+      <div class="bg-green-50 rounded-2xl p-8 mb-10">
+        <h3 class="text-2xl font-bold mb-4">What We Want to Change</h3>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>Lack of education for children</li>
+          <li>Poverty and hunger in vulnerable communities</li>
+          <li>Lack of support and opportunity for women</li>
+          <li>The loss of dignity caused by neglect and violence</li>
+        </ul>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <img src="/mnt/data/51478bb1-8b19-4a76-a296-b75f3942366b.jpg" alt="Women receiving support" class="w-full h-[360px] object-cover rounded-2xl shadow">
+        <img src="/mnt/data/4f4bdf91-4248-409b-b0a6-b4b0b6602176.jpg" alt="Community group during outreach" class="w-full h-[360px] object-cover rounded-2xl shadow">
+      </div>
+    </section>
+  </main>
+
+  <!-- GALLERY PAGE -->
+  <main id="gallery" class="page">
+    <section class="max-w-7xl mx-auto py-16 px-4">
+      <h2 class="text-4xl font-bold mb-8 text-green-700">Gallery</h2>
+      <p class="mb-8 text-lg">Moments from our outreach, support work, and community activities.</p>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <img src="/mnt/data/4f4bdf91-4248-409b-b0a6-b4b0b6602176.jpg" alt="Group outreach photo" class="w-full h-72 object-cover rounded-2xl shadow">
+        <img src="/mnt/data/1607d5dc-9241-4fe7-adc5-49b8f1d129d6.jpg" alt="Distribution activity" class="w-full h-72 object-cover rounded-2xl shadow">
+        <img src="/mnt/data/94BA962C-6D77-4626-9248-DD3C0CE274B0.jpg" alt="Community selfie with children" class="w-full h-72 object-cover rounded-2xl shadow">
+        <img src="/mnt/data/a69c4a87765e1f5621dfd28074a63cb8 - Copy.JPG" alt="Women receiving support" class="w-full h-72 object-cover rounded-2xl shadow">
+        <img src="/mnt/data/a1b70ca3ee76731dcf9fb78c70fc805f - Copy.JPG" alt="Group receiving donated items" class="w-full h-72 object-cover rounded-2xl shadow">
+        <img src="/mnt/data/4d43f4a30a475277a619772532c4790b - Copy.JPG" alt="Community group smiling" class="w-full h-72 object-cover rounded-2xl shadow">
+        <img src="/mnt/data/a854a592f04e8cd6b6cd5ba6ec8e2a1e - Copy.JPG" alt="Sorting donated clothes" class="w-full h-72 object-cover rounded-2xl shadow">
+        <img src="/mnt/data/51478bb1-8b19-4a76-a296-b75f3942366b.jpg" alt="Children holding posters" class="w-full h-72 object-cover rounded-2xl shadow">
+        <img src="/mnt/data/bdffc3dd-669d-43c7-be4e-118789efff18.jpg" alt="Foundation volunteers posing together" class="w-full h-72 object-cover rounded-2xl shadow">
+      </div>
+    </section>
+  </main>
+
+  <!-- DONATE PAGE -->
+  <main id="donate" class="page">
+    <section class="bg-gray-100 py-16 px-4">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl font-bold mb-6 text-green-700">Support Our Mission</h2>
+        <p class="text-lg mb-10">Your donation helps provide care, clothing, support, and opportunity for children and women in need.</p>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl shadow p-6">
+            <h3 class="text-2xl font-semibold mb-3">PayPal</h3>
+            <p class="mb-4">Donate online securely with PayPal.</p>
+            <a href="https://www.paypal.com/donate?business=sandrimani08@gmail.com" target="_blank" class="bg-blue-600 text-white px-5 py-3 rounded-2xl inline-block hover:bg-blue-700">Donate with PayPal</a>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow p-6">
+            <h3 class="text-2xl font-semibold mb-3">Zelle</h3>
+            <p class="mb-4">Send your support directly.</p>
+            <p class="font-bold text-lg">+1 (571) 839-3233</p>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow p-6">
+            <h3 class="text-2xl font-semibold mb-3">Cash App</h3>
+            <p class="mb-4">Quick and easy giving.</p>
+            <a href="https://cash.app/$SandraAmani" target="_blank" class="bg-green-600 text-white px-5 py-3 rounded-2xl inline-block hover:bg-green-700">$SandraAmani</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT PAGE -->
+  <main id="contact" class="page">
+    <section class="max-w-5xl mx-auto py-16 px-4">
+      <h2 class="text-4xl font-bold mb-8 text-green-700">Contact & Inquiries</h2>
+      <div class="bg-white rounded-2xl shadow p-8 md:p-10 space-y-4 text-lg">
+        <p><strong>Email:</strong> amanisandra3233@gmail.com</p>
+        <p><strong>Phone:</strong> 571-839-3233</p>
+        <p><strong>Office Address:</strong> 7943 W Orange Dr, Glendale, AZ 85303</p>
+        <p class="pt-4">We would love to hear from donors, volunteers, and supporters who want to help us make a difference.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center py-6 bg-white border-t mt-8">
+    <p>© 2026 UCH Foundation. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const pages = document.querySelectorAll('.page');
+    const links = document.querySelectorAll('.nav-link');
+
+    function showPage() {
+      const hash = window.location.hash || '#home';
+      const targetPage = document.querySelector(hash);
+
+      pages.forEach(page => page.classList.remove('active'));
+      links.forEach(link => link.classList.remove('active'));
+
+      if (targetPage && targetPage.classList.contains('page')) {
+        targetPage.classList.add('active');
+        const activeLink = document.querySelector(`a[href="${hash}"]`);
+        if (activeLink) activeLink.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        document.querySelector('#home').classList.add('active');
+        document.querySelector('a[href="#home"]').classList.add('active');
+      }
+    }
+
+    window.addEventListener('hashchange', showPage);
+    window.addEventListener('load', showPage);
+  </script>
+</body>
+</html>
